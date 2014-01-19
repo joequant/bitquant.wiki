@@ -1,4 +1,4 @@
-* Web technologies
+h2 Web technologies
 * http://www.emberjs.com/
 * http://flask.pocoo.org/
 
