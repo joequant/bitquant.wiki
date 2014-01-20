@@ -1,15 +1,15 @@
 ## Web technologies
-* http://www.emberjs.com/ 
+* **http://www.emberjs.com/ **
 * http://www.extjs.com/
 * http://flask.pocoo.org/ - microframework
 * http://www.mootools.org/
 * http://www.eyeos.com/ - os creation tool - too much functionality + buy-in
 
 ## App framework
-* http://qooxdoo.org/
+* **http://qooxdoo.org/**
 
 ## Charting
-* http://www.humblesoftware.com/envision
+* **http://www.humblesoftware.com/envision**
 * http://www.humblesoftware.com/finance/index
 * http://www.humblesoftware.com/flotr2
 
