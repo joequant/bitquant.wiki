@@ -1,3 +1,6 @@
+[[Bittrader requirements]]
+[[Bittrader schedule]]
+
 ## Web technologies
 * **http://www.emberjs.com/ **
 * http://www.extjs.com/
