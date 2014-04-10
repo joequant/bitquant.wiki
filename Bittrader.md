@@ -1,5 +1,10 @@
+[[Install]]
+
 [[Bittrader requirements]]
 [[Bittrader schedule]]
+
+
+
 
 ## Web technologies
 * **http://www.emberjs.com/ **
