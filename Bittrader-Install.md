@@ -2,6 +2,10 @@ The current install images for bittrader can be downloaded from
 
 http://sourceforge.net/projects/bitquant/files/bitstation
 
+The username is "user".  The password for both root and "user" is cubswin:)
+
+You should be able to connect to the server via the web address "http://bitstation.lan/"
+
 The OVA image can be loaded via the "import appliance" function of VirtualBox.
 
 The VDI image can be configured using "Mageia (64 bit)" for the linux.
