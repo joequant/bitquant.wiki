@@ -5,6 +5,7 @@ http://sourceforge.net/projects/bitquant/files/bitstation/
 On windows, install
 
 VirtualBox from http://www.virtualbox.org/
+Networking should be set to "bridged mode"
 Bonjour from http://support.apple.com/kb/DL999
 
 On linux install VirtualBox.
