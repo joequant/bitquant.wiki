@@ -9,7 +9,7 @@ WINDOWS installation
 You will need to set the networking to "bridge"
 Also you will need to install VirtualBox from https://www.virtualbox.org/ and "Bonjuur for windows" from http://support.apple.com/kb/DL999 
 
-You should be able to connect to the server via the web address "http://bitstation.lan/"
+You should be able to connect to the server via the web address "http://bitstation.local/"
 
 The OVA image can be loaded via the "import appliance" function of VirtualBox.
 
