@@ -59,7 +59,7 @@ incorporated or unincorporated, or a government or municipal government authorit
   * http://www.customs.gov.hk/en/whats_new/licensing/index.html
 
 * Recommendations for crowdsourcers
-  * Do not try to look like a bank
+  * Do not try to look like a bank or a securities firm if you don't want to be regulated like a bank or securities firm.
   * You want to look like a *pawn shop*, *money lender*, a *currency transmitter*, or an *investment club*
-  * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities
+  * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities.  Do not offer securities.  Do not advertise.  Do not take deposits.
   * Don't think Central investment bank.  Think Wan Chai pawnshop or currency exchanger.  Think Hong Kong Jockey Club
