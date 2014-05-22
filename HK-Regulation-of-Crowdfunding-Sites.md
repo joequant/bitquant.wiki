@@ -3,8 +3,8 @@ Hong Kong regulatory notes on crowdfunding
 * HK has English Common Law - Everything is permitted unless prohibited by law
 
 * General administrative standards 
-"natural justice" - private citizen should be given notice of any action and has a right to hearing
-"Wednesbury Reasonableness" - court will strike down administrative action if no rational person could have made it.  Very high bar for judicial intervention
+ * "natural justice" - private citizen should be given notice of any action and has a right to hearing
+ * "Wednesbury Reasonableness" - court will strike down administrative action if no rational person could have made it.  Very high bar for judicial intervention
 
 ** Hong Kong local 
 *** Basic Law mandate to preserve international financial center
