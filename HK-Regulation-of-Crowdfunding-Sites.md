@@ -73,9 +73,10 @@ incorporated or unincorporated, or a government or municipal government authorit
   * Need to kill margins
   * Need to look at *Islamic financing*.  Islamic law contains a lot of tradition to avoid abuses of money lending.
 
-* Why the VC/Silicon Valley model is fundamentally broken?
+* Why the VC/Silicon Valley model is fundamentally broken for HK?
   * VC/Silicon Valley are wonderful but you *cannot* run an entire economy on VC's.
   * It's wonderful if you *want* to become the next multi-billionaire.  But it's hell if you have an economy where you *have* to be the next multi-billionaire, because it's just impossible for everyone to be a multi-billionaire.
+  * There can be only one google, and only one facebook.  What do we do about the 6 billion - 2 people that aren't the CEO of google or facebook?
   * huge returns for a few businesses -> most businesses will fail
   * not all businesses are going to be google.  We need financing solutions for small businesses that want to stay small businesses
   * small businesses + networks > big business
