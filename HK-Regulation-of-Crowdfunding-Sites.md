@@ -75,6 +75,17 @@ incorporated or unincorporated, or a government or municipal government authorit
   * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities.  Do not offer securities.  Do not advertise.  Do not take deposits.  The less automation and the more face-to-face interaction the better.
   * Don't think Central investment bank.  Think Wan Chai pawnshop or currency exchanger.  Think Hong Kong social club
 
+* Possible structure for crowd funding non-scalable business
+  * Makes it easy for people to apply for money lending licenses.
+  * Money lending licenses are administered by the Companies Registry.  They should be open to "pre-packaged" forms.
+  * Once someone is an licensed money lender, then you can take deposits from them.  Also any notifications would not be considered public advertisements
+  * Standardize the terms of the loan.  Convertible note with the equity in the company as security for the loan.
+
+* Another possible structure
+  * Don't touch the money.  Don't take deposits at all
+  * Match making services with a yearly subscription fee
+  * Not public advertising
+
 * Miscellaneous
   * Marcus Goldman started as a money lender on the lower east side
   * Traditionally, people *hated* money lenders.  Investment bankers did what they could not not look like money lenders, and become "respectible"
