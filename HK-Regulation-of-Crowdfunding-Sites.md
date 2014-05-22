@@ -92,6 +92,7 @@ incorporated or unincorporated, or a government or municipal government authorit
 
 * This can be applied to high technology
   * The Shenzhen cell phone market.  The entire Shenzhen manufacturing infrastructure
+  * *insanely short cycles*.  Massive parallel computing.
 
 * What Bitquant Research Laboratory is doing 
   * We need to make money lending a *low margin*, *high service*, *highly personalized*, *high data* business.  
