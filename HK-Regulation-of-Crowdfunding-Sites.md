@@ -57,7 +57,7 @@ incorporated or unincorporated, or a government or municipal government authorit
 * Cap 163 - Money Lending Ordinance
  * Offense to carry a business as a money lender
  * *small business friendly* - licensing designed for small businesses.  No capital requirements. 
- * administered by the Company Registry - http://www.cr.gov.hk/en/public/moneylender.htm
+ * administered by the Company Registry and the Hong Kong Police - http://www.cr.gov.hk/en/public/moneylender.htm
  * regulatory goal - prevent predatory lending.  Look at moral character of lender
  * Exemption for money lending license for secured loans to companies
 
