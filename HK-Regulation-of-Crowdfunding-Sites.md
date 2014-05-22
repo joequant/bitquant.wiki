@@ -16,6 +16,7 @@ Hong Kong regulatory notes on crowdfunding
  * HK has no general fund law and no statutory framework for funds.  Should cooperate with hedge funds and FSDC to insure that any laws are "crowdfunding" friendly
 
 * Banking Ordinance Ch 155
+ * DO NOT OFFER CHECKING, SAVING ACCOUNTS OR TAKE DEPOSITS
  * Until 1964, anyone could open a bank.  Bank regulations were changed in response to banking runs in 1962 and another set of bank runs in 1982-1986.
  * Extremely high level of capital and compliance.  VERY SME unfriendly
  * Regulatory goals - Prevent bank runs and bailouts.  No small businesses 
@@ -28,11 +29,12 @@ Hong Kong regulatory notes on crowdfunding
    * a) means a loan of money - (i) at interest, at no interest or at negative interest; or (ii) repayable at a premium or repayable with any consideration in money or money’s worth; but
    * (b) does not include a loan of money - (i) upon terms involving the issue, by any company, of debentures or other securities in respect of which a prospectus has been registered under the Companies Ordinance (Cap. 32); (ii) upon terms referable to the provision of property or services; or (iii)
 by one company to another (neither company being an authorized institution) at a time when one is a subsidiary of the other or both are subsidiaries of another company
- * Exceptions in Section 3).  You can take deposits if the deposits are secured by a mortgage.  Also you can take deposits *from* a money lender or pawn shop 
- * HKMA says that they will not consider you to be in the business of taking deposits if you don't have more than five loans in 30 days. http://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/guide-authorization/Chapter-2.pdf
+   * Exceptions in Section 3).  You can take deposits if the deposits are secured by a mortgage.  Also you can take deposits *from* a money lender or pawn shop 
+   * HKMA says that they will not consider you to be in the business of taking deposits if you don't have more than five loans in 30 days. http://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/guide-authorization/Chapter-2.pdf
    * Money broker defined as intermediary between "authorized institution" and
 
 * Securities Futures Ordnance - Cap 571 
+  * DO NOT ADVERTISE SECURITIES TO THE PUBLIC.  DO NOT OFFER SECURITIES.  DO NOT DEAL IN SECURITIES.  DO NOT ISSUE STRUCTURED PRODUCTS. DO NOT OPERATE AN AUTOMATED TRADING SYSTEM.
   * Adopted in the early 1990's.  Response to collapse and bailout in of HK Futures Exchange.  Regulatory authority added in include "structured products" in response to Lehman mini-bonds
   * Recent history.  Collapse of HK Merchantile Exchange as automated trading service
   * High level of capital and compliance.  Less than banks, but still unfriendly to SME's  
@@ -54,7 +56,7 @@ incorporated or unincorporated, or a government or municipal government authorit
 
 * Cap 163 - Money Lending Ordinance
  * Offense to carry a business as a money lender
- * *small business friendly* - licensing designed for pawn shops 
+ * *small business friendly* - licensing designed for small businesses.  No capital requirements. 
  * administered by the Company Registry - http://www.cr.gov.hk/en/public/moneylender.htm
  * regulatory goal - prevent predatory lending.  Look at moral character of lender
  * Exemption for money lending license for secured loans to companies
