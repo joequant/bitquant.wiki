@@ -17,24 +17,33 @@ Hong Kong regulatory notes on crowdfunding
 
 * Banking Ordinance Ch 155
  * Until 1964, anyone could open a bank.  Bank regulations were changed in response to banking runs in 1962 and another set of bank runs in 1982-1986.
- * High level of capital and compliance
- * License required to undertake the banking business.  
+ * Extremely high level of capital and compliance.  VERY SME unfriendly
+ * Regulatory goals - Prevent bank runs and bailouts.  No small businesses 
+ * License required to undertake the banking business or to take deposits
  * Illegal to call oneself a "bank"
  * Banking business defined as means the business of either or both of the following-
    * (a) receiving from the general public money on current, deposit, savings or other similar account repayable on demand or within less than the period specified in item 1 of the First Schedule or with a period of call or notice of less than that period; (Amended 4 of 1997 s. 3)
    * (b) paying or collecting cheques drawn by or paid in by customers; 
- * License required to be money broker
-   * Money broker defined as
+ * Taking deposits, where a deposit means
+   * a) means a loan of money - (i) at interest, at no interest or at negative interest; or (ii) repayable at a premium or repayable with any consideration in money or money’s worth; but
+   * (b) does not include a loan of money - (i) upon terms involving the issue, by any company, of debentures or other securities in respect of which a prospectus has been registered under the Companies Ordinance (Cap. 32); (ii) upon terms referable to the provision of property or services; or (iii)
+by one company to another (neither company being an authorized institution) at a time when one is a subsidiary of the other or both are subsidiaries of another company
+ * Exceptions in Section 3).  You can take deposits if the deposits are secured by a mortgage.  Also you can take deposits *from* a money lender or pawn shop 
+ * HKMA says that they will not consider you to be in the business of taking deposits if you don't have more than five loans in 30 days. http://www.hkma.gov.hk/media/eng/doc/key-functions/banking-stability/guide-authorization/Chapter-2.pdf
+   * Money broker defined as intermediary between "authorized institution" and
 
 * Securities Futures Ordnance - Cap 571 
   * Adopted in the early 1990's.  Response to collapse and bailout in of HK Futures Exchange.  Regulatory authority added in include "structured products" in response to Lehman mini-bonds
-  * High level of capital and compliance
+  * Recent history.  Collapse of HK Merchantile Exchange as automated trading service
+  * High level of capital and compliance.  Less than banks, but still unfriendly to SME's  
   * SFC can regulated "regulated activities" see http://www.sfc.hk/web/EN/regulatory-functions/intermediaries/licensing/guide-to-licence-application/regulated-activities.html
     * dealing in securities
     * advising in securities
     * "securities" defined as 
        * shares, stocks, debentures, loan stocks, funds, bonds or notes of, or issued by, a body, whether
-incorporated or unincorporated, or a government or municipal government authority; 
+incorporated or unincorporated, or a government or municipal government authority; (and other things)
+    * "structured products" regulated by SFC.  defined as
+       * an instrument under which the return is determined by reference to the occurrence of an event, or changes in the price of any type of securities, commodity, index, property, interest rate, currency exchange rate or futures contracts. There are various exclusions from the definition, such as collective investment schemes, convertible debentures, variable interest rate debentures, depositary receipts, gambling products and insurance.
     * creating an "automated trading system"
        * automated trading services means services provided by means of electronic facilities, not being facilities provided by a recognized exchange company or a recognized clearing house, whereby-
        * (a) offers to sell or purchase securities or futures contracts are regularly made or accepted in a way that forms or results in a binding transaction in accordance with established methods, including any method commonly used by a stock market or futures market;
@@ -60,9 +69,9 @@ incorporated or unincorporated, or a government or municipal government authorit
 
 * Recommendations for crowdsourcers
   * Do not try to look like a bank or a securities firm if you don't want to be regulated like a bank or securities firm.
-  * You want to look like a *pawn shop*, *money lender*, a *currency transmitter*, or an *investment club*
-  * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities.  Do not offer securities.  Do not advertise.  Do not take deposits.
-  * Don't think Central investment bank.  Think Wan Chai pawnshop or currency exchanger.  Think Hong Kong Jockey Club
+  * You want to look like a *money lender* or a *currency transmitter*
+  * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities.  Do not offer securities.  Do not advertise.  Do not take deposits.  The less automation and the more face-to-face interaction the better.
+  * Don't think Central investment bank.  Think Wan Chai pawnshop or currency exchanger.  Think Hong Kong social club
 
 * Miscellaneous
   * Marcus Goldman started as a money lender on the lower east side
