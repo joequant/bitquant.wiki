@@ -139,3 +139,5 @@ incorporated or unincorporated, or a government or municipal government authorit
 * What Bitquant Research Laboratory is doing 
   * We need to make money lending a *low margin*, *high service*, *highly personalized*, *high data* business.  
   * Making finance *mobile*.  You shouldn't have to go to the money, the money should come to you.  Because you cannot use mass-media to offer securities, you have to do things with word of mouth and face-to-face
+
+http://www.onc.hk/pub/oncfile/publication/corporate/0610_EN_Regulation_for_Offering_Investments.pdf
