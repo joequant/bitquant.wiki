@@ -53,6 +53,12 @@ incorporated or unincorporated, or a government or municipal government authorit
     * asset management
   * Other regulated activities 
     * offers of investment to the *public* (Section 103)
+  * Policy limits by the SFC.  As a matter of policy (and not law), the SFC generally will not intervene if one of the following is true.  These are policy limits and the SFC is free to override them at will....
+     * The offer is made only to professional investors
+     * The offer is made to fewer than 50 people
+     * The total amount of the offer is less than HKD 5,000,000
+     * The minimum investment is *greater* than HKD 500,000
+     * No HK residents are being offered or are participating in the investment
 
 * Cap 163 - Money Lending Ordinance
  * Offense to carry a business as a money lender
@@ -86,7 +92,7 @@ incorporated or unincorporated, or a government or municipal government authorit
      * We are not making an offerings to the general public
   * OR We are touching securities but we are doing so under a policy/statutory limit
      * Non-HK residents.  We are not talking to any HK residents or doing business in Hong Kong
-     * Small offering.  We are doing a private placement that is under the policy limits set by the SFC
+     * Small offering.  We are doing a private placement that is under the policy limits set by the SFC.   
      * accreditted investors only.
 * Possible structure for crowd funding non-scalable business
   * Makes it easy for people to apply for money lending licenses.
