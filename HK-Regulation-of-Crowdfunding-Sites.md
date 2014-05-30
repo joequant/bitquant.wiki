@@ -75,6 +75,19 @@ incorporated or unincorporated, or a government or municipal government authorit
   * Loans are much easier to deal with from a HK regulatory standpoint since they are not securities.  Do not offer securities.  Do not advertise.  Do not take deposits.  The less automation and the more face-to-face interaction the better.
   * Don't think Central investment bank.  Think Wan Chai pawnshop or currency exchanger.  Think Hong Kong social club
 
+* Things you want to tell HK regulators
+  * We aren't a bank
+     * We don't accept cash deposits. 
+  * We don't touch securities
+     * The products we deal with are loans or are things that clearly would not be traded on a securities exchange.  
+     * It helps if the products you deal with are not equity investments in a company.  Example of something that would not be a security is a claim on the cash flow of a company.
+  * OR We are touching securities but we are not a regulated business
+     * We are not doing any advising, underwriting, or dealing in securities, and we are not operating an automated trading service
+     * We are not making an offerings to the general public
+  * OR We are touching securities but we are doing so under a policy/statutory limit
+     * Non-HK residents.  We are not talking to any HK residents or doing business in Hong Kong
+     * Small offering.  We are doing a private placement that is under the policy limits set by the SFC
+     * accreditted investors only.
 * Possible structure for crowd funding non-scalable business
   * Makes it easy for people to apply for money lending licenses.
   * Money lending licenses are administered by the Companies Registry.  They should be open to "pre-packaged" forms.
