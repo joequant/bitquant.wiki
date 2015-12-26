@@ -6,3 +6,6 @@ This is the wiki for Bitquant Research Laboratories
 [[Meetups]]
 
 [[HK Regulation of Crowdfunding Sites]]
+
+== Current projects ==
+[[Integrating Spyre into Juptyer]]
